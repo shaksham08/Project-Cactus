@@ -12,8 +12,8 @@ const clientUrl = process.env.CLIENT_URL;
 
 app.use(
   cors({
-    origin: clientUrl || true,
-    credentials: Boolean(clientUrl),
+    origin: true,
+    credentials: true,
   })
 );
 app.use(helmet());
