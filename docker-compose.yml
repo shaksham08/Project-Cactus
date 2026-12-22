@@ -1,0 +1,16 @@
+services:
+  backend:
+    image: backendv2:latest
+    container_name: cactus_backend
+    env_file: /cactus-backend/.env
+    ports: 
+     - "5000:5000"
+    restart: unless-stopped
+
+  frontend:
+    image: frontendv4:latest
+    container_name: cactus_frontend
+    env_file: /cactus-frontend/.env
+    ports: 
+     - "80:80"
+    restart: unless-stopped
